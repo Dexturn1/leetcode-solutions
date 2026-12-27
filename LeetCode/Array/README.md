@@ -84,3 +84,9 @@
 | 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium |
+| 1441 | [Build an Array With Stack Operations](https://leetcode.com/problems/build-an-array-with-stack-operations/) | Medium |
+| 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy |
+| 645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | Easy |
+| 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy |
+| 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy |
+| 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy |

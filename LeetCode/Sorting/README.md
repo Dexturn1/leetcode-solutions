@@ -15,3 +15,5 @@
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy |
 | 1048 | [Longest String Chain](https://leetcode.com/problems/longest-string-chain/) | Medium |
 | 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium |
+| 645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | Easy |
+| 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy |
