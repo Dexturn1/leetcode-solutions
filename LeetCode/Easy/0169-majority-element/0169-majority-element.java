@@ -16,11 +16,6 @@ class Solution {
             }else{
                 count--;
             }
-
-            if(count < 0){
-                count = 0;
-            }
-
         }
 
         return num;
