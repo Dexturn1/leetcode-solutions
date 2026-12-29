@@ -14,3 +14,4 @@
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy |
 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium |
+| 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy |

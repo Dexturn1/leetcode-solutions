@@ -23,3 +23,4 @@
 | 645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | Easy |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy |

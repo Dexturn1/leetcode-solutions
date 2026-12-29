@@ -1,24 +1,23 @@
 class Solution {
     public int majorityElement(int[] nums) {
-        
 
-        int count = 0;
-        int x = 0;
+        int n = nums.length;
 
-
-        for(int num: nums){
+        int count = 0; 
+        int num = -1;
+        for(int i = 0; i<n; i++){
 
             if(count == 0){
-                x = num;
+                num = nums[i];
             }
 
-            if(num == x){
+            if(num == nums[i]){
                 count++;
             }else{
-                count --;
+                count--;
             }
         }
 
-        return x;
+        return num;
     }
 }

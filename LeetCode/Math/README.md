@@ -13,3 +13,4 @@
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy |
 | 1401 | [Circle and Rectangle Overlapping](https://leetcode.com/problems/circle-and-rectangle-overlapping/) | Medium |
+| 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy |

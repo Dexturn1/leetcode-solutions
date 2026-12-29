@@ -3,18 +3,18 @@ class Solution {
         int pos = 0;
         int neg = 1;
 
-        int []tmp = new int[nums.length];
+        int ans[] = new int[nums.length];
 
-        for(int num: nums){
-            //  pos
-            if(num >= 0){
-                tmp[pos] = num;
-                pos += 2;
-            }else{
-                tmp[neg] = num;
+        for(int i: nums){
+            if(i < 0){
+                ans[neg] = i;
                 neg += 2;
+            }else{
+                ans[pos] = i;
+                pos+= 2;
             }
         }
-        return tmp;
+        return ans;
+        
     }
 }
